@@ -96,7 +96,7 @@ IN_DTBO_LAUREL="out/arch/arm64/boot/dts/xiaomi/laurel_sprout-trinket-overlay.dtb
 ## Customizable vars
 
 # FloppyKernel version
-FK_VER="v2.0b"
+FK_VER="v1.1"
 
 # Toggles
 USE_CCACHE=1
@@ -213,7 +213,7 @@ else
     CK_TYPE="Vanilla"
     CK_TYPE_SHORT="V"
 fi
-ZIP_PATH="$KDIR/build/Floppy_$FK_VER-$CK_TYPE-$CODENAME-$DATE.zip"
+ZIP_PATH="$KDIR/build/youss_$FK_VER-$CK_TYPE-$CODENAME-$DATE.zip"
 
 echo -e "\n$(log_info "Build info:")
 - Device: $DEVICE ($CODENAME)
